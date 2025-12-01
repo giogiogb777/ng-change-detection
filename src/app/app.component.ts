@@ -1,4 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, ViewChild } from '@angular/core';
+import { ObsPlaygroundComponent } from './obs-playground/obs-playground.component';
+import { Subject } from 'rxjs';
 
 @Component({
   selector: 'app-root',
