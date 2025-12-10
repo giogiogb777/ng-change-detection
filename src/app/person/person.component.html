@@ -1,0 +1,35 @@
+<div class="component-label">PersonComponent</div>
+
+<div class="section">
+  <h3>Result using manual calculation of full name:</h3>
+  <p>Kudos to <strong>{{ calculateFullNameManual() }}</strong> for the work she has been doing on Angular!</p>
+  <p class="counter">Number of times calculated: <span class="badge">{{ manualCalculationCount }}</span></p>
+</div>
+
+<div class="section">
+  <h3>Result using getter to calculate full name:</h3>
+  <p>Kudos to <strong>{{ fullNameGetter }}</strong> for the work she has been doing on Angular!</p>
+  <p class="counter">Number of times calculated: <span class="badge">{{ getterCalculationCount }}</span></p>
+</div>
+
+<div class="section">
+  <h3>Result using pure pipe to calculate full name:</h3>
+  <p>Kudos to <strong>{{ person | fullName }}</strong> for the work she has been doing on Angular!</p>
+</div>
+
+<div class="section">
+  <h3>With async pipe:</h3>
+  <p>Kudos to <strong>{{ (person$ | async)?.firstName || 'null' }}</strong> for the work she has been doing on Angular!</p>
+  <p>Age In Seconds: <strong>{{ ageInSeconds }}</strong></p>
+</div>
+
+<div class="section">
+  <h3>Trigger change detection</h3>
+  <div class="hover-zone" (mouseover)="onMouseOver()" (mouseout)="onMouseOut()">
+    Hover your mouse here to trigger mouseover and mouseout
+  </div>
+  <div class="hover-zone" (mousemove)="onMouseMove()">
+    Hover your mouse here to trigger mousemove
+  </div>
+  <button (click)="doSomethingUnrelated()">Do something unrelated inside PersonComponent</button>
+</div>

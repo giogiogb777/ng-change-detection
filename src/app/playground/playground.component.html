@@ -1,0 +1,24 @@
+<div class="component-label">PlaygroundComponent</div>
+<h1>CDR Playground</h1>
+
+<div class="controls">
+  <button (click)="nextPerson()">Next person</button>
+  <button (click)="doSomethingUnrelated()">Do something unrelated in parent component</button>
+</div>
+
+<div class="components-row">
+  <div class="main-column">
+    <app-person 
+      [person]="currentPerson"
+      [manualCalculationCount]="manualCalculationCount"
+      [getterCalculationCount]="getterCalculationCount"
+      [person$]="person$"
+      (manualCalculated)="manualCalculationCount = $event"
+      (getterCalculated)="getterCalculationCount = $event">
+    </app-person>
+  </div>
+
+  <div class="side-column">
+    <app-sibling></app-sibling>
+  </div>
+</div>

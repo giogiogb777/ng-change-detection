@@ -1,0 +1,14 @@
+<ng-container *ngIf="loadChangeDetection()"></ng-container>
+<div class="component-label">SiblingComponent</div>
+
+<h3>Sibling Component</h3>
+<p>This component is a <strong>sibling</strong> of PersonComponent.</p>
+<p>When you interact with PersonComponent, this component's change detection also runs!</p>
+
+<div class="stats">
+  <p>Button clicks: <span class="badge">{{ clickCount }}</span></p>
+  <p>CD cycles: <span class="badge warning">{{ cdCount }}</span></p>
+</div>
+
+<button (click)="onClick()">Click me (triggers CD in PersonComponent too!)</button>
+<button (mousemove)="({})">Mouseover</button>

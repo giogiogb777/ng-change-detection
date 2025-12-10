@@ -1,0 +1,71 @@
+:host {
+  display: block;
+  border: 3px solid #2196f3;
+  border-radius: 8px;
+  padding: 20px;
+  background-color: rgba(33, 150, 243, 0.02);
+  position: relative;
+}
+
+.component-label {
+  position: absolute;
+  top: -12px;
+  left: 16px;
+  background: #2196f3;
+  color: white;
+  padding: 2px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+h3 {
+  margin: 8px 0 12px 0;
+}
+
+p {
+  margin: 4px 0;
+  font-size: 14px;
+}
+
+.stats {
+  margin: 12px 0;
+  padding: 8px;
+  background: rgba(33, 150, 243, 0.1);
+  border-radius: 4px;
+
+  p {
+    margin: 4px 0;
+  }
+}
+
+.badge {
+  display: inline-block;
+  background-color: #2196f3;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: bold;
+  min-width: 20px;
+  text-align: center;
+
+  &.warning {
+    background-color: #ff9800;
+  }
+}
+
+button {
+  padding: 8px 16px;
+  cursor: pointer;
+  border: 1px solid #2196f3;
+  background: #fff;
+  border-radius: 4px;
+  color: #2196f3;
+  font-weight: bold;
+
+  &:hover {
+    background: #e3f2fd;
+  }
+}

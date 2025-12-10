@@ -8,6 +8,10 @@ import { ComponentOneComponent } from './component-one/component-one.component';
 import { ComponentTwoComponent } from './component-two/component-two.component';
 import { LoggerPipe } from './logger.pipe';
 import { ButtonComponent } from './button/button.component';
+import { PlaygroundComponent } from './playground/playground.component';
+import { PersonComponent } from './person/person.component';
+import { FullNamePipe } from './full-name.pipe';
+import { SiblingComponent } from './sibling/sibling.component';
 
 @NgModule({
   declarations: [
@@ -16,7 +20,11 @@ import { ButtonComponent } from './button/button.component';
     ComponentOneComponent,
     ComponentTwoComponent,
     LoggerPipe,
-    ButtonComponent
+    ButtonComponent,
+    PlaygroundComponent,
+    PersonComponent,
+    FullNamePipe,
+    SiblingComponent
   ],
   imports: [
     CommonModule,
