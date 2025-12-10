@@ -1,0 +1,19 @@
+:host {
+  display: block;
+  border: 3px solid #9c27b0;
+  padding: 16px;
+  margin: 8px;
+  border-radius: 8px;
+  background-color: rgba(156, 39, 176, 0.05);
+
+  &::before {
+    content: 'ButtonComponent';
+    display: block;
+    font-size: 12px;
+    font-weight: bold;
+    color: #9c27b0;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+}

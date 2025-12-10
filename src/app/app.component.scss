@@ -1,0 +1,19 @@
+:host {
+  display: block;
+  border: 3px solid #e91e63;
+  padding: 16px;
+  margin: 8px;
+  border-radius: 8px;
+  background-color: rgba(233, 30, 99, 0.05);
+
+  &::before {
+    content: 'AppComponent';
+    display: block;
+    font-size: 12px;
+    font-weight: bold;
+    color: #e91e63;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+}

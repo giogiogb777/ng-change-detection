@@ -11,4 +11,8 @@ export class ComponentTwoComponent {
     console.log('ComponentTwoComponent change detection triggered');
     return true;
   }
+
+  increaseCounter() {
+    this.counter++;
+  }
 }
