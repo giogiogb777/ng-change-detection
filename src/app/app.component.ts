@@ -1,6 +1,4 @@
 import { Component, ViewChild } from '@angular/core';
-import { ObsPlaygroundComponent } from './obs-playground/obs-playground.component';
-import { Subject } from 'rxjs';
 
 @Component({
   selector: 'app-root',
@@ -9,4 +7,10 @@ import { Subject } from 'rxjs';
 })
 export class AppComponent {
   title = 'my-app';
+
+  loadChangeDetection() {
+    console.log('AppComponent change detection triggered');
+
+    return true;
+  }
 }
